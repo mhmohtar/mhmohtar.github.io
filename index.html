@@ -24,9 +24,8 @@
   <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg navbar-tech fixed-top" id="mainNavbar">
     <div class="container">
-      <a class="navbar-brand navbar-brand-tech" href="#home" id="brandLink">
-        <span class="brand-terminal-symbol">&gt;_</span>
-        <span class="brand-name">Moh Mohtar</span>
+      <a class="navbar-brand navbar-brand-tech" href="#home" id="brandLink" aria-label="Kembali ke home">
+        <span class="brand-monogram" aria-hidden="true">MR</span>
       </a>
 
       <button class="navbar-toggler border-0 text-cyan" type="button" data-bs-toggle="collapse"
@@ -85,7 +84,7 @@
           <!-- Baris Metrik Dampak -->
           <div class="impact-metrics-bar" id="impactMetrics">
             <div class="metric-item">
-              <div class="metric-value" id="metricExp">5+</div>
+              <div class="metric-value" id="metricExp">3+</div>
               <div class="metric-label">Years Coding</div>
             </div>
             <div class="metric-item">
@@ -484,26 +483,31 @@
   <!-- FOOTER -->
   <footer class="footer-tech">
     <div class="container">
-      <div class="footer-inner">
-        <div class="d-flex align-items-center gap-2">
-          <span class="text-cyan font-mono fw-bold">&gt;_</span>
-          <span class="footer-brand">Moh Mohtar</span>
-          <span class="text-dim">| Dark Tech Architecture Edition</span>
-        </div>
-        <div class="text-dim">
-          &copy; <span id="currentYear">2026</span> Moh Mohtar. All rights reserved.
-        </div>
-        <div class="d-flex gap-3">
-          <a href="https://github.com/mhmohtar/" class="text-muted hover-cyan text-decoration-none" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/mhmohtar/" class="text-muted hover-cyan text-decoration-none"
-            aria-label="LinkedIn">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a href="#home" class="text-muted hover-cyan text-decoration-none" aria-label="Back to Top">
-            <i class="fa-solid fa-arrow-up"></i>
-          </a>
+      <div class="footer-main">
+        <a class="footer-brand-lockup" href="#home">
+          <span class="footer-brand-mark">&gt;_</span>
+          <span class="footer-brand-copy">
+            <strong>Moh Mohtar</strong>
+            <small>Full-Stack Web Developer</small>
+          </span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Navigasi footer">
+          <a href="#project">Proyek</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Kontak</a>
+        </nav>
+
+        <div class="footer-meta">
+          <div class="footer-socials">
+            <a href="https://github.com/mhmohtar/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mhmohtar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+          <span class="footer-copyright">&copy; <span id="currentYear">2026</span> Moh Mohtar</span>
         </div>
       </div>
     </div>
