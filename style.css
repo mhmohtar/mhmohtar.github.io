@@ -2365,3 +2365,221 @@ section { padding: 5.5rem 0; }
   transition: background-color 160ms ease, transform 160ms ease;
 }
 .navbar-brand-tech:hover .brand-monogram { background: #1d4ed8; transform: translateY(-1px); }
+
+/* Personal, editorial navigation */
+.navbar-tech {
+  padding: 0.8rem 0;
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1px solid #e9e7e2;
+  box-shadow: none;
+  backdrop-filter: blur(12px);
+}
+.navbar-tech.scrolled {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border-bottom-color: #e9e7e2;
+  box-shadow: 0 5px 18px rgba(23, 32, 51, 0.045);
+}
+.navbar-tech > .container { min-height: 48px; }
+.navbar-brand-tech { gap: 0.7rem; margin-right: 2.5rem; }
+.navbar-brand-tech { margin-right: 0; }
+.brand-name-lockup {
+  color: #172033;
+  font-size: 1.08rem;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+.brand-period { color: #2563eb; }
+.brand-monogram {
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  background: #172033;
+  border-radius: 50%;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: -0.04em;
+  box-shadow: none;
+}
+.navbar-brand-tech:hover .brand-monogram { background: #2563eb; }
+.brand-name-lockup {
+  color: #172033;
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.nav-pill-wrapper {
+  gap: clamp(0.55rem, 1.7vw, 1.7rem);
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.navbar-tech .nav-link {
+  position: relative;
+  padding: 0.45rem 0 !important;
+  color: #697386 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0;
+  font-size: 0.88rem;
+  font-weight: 550;
+  transition: color 160ms ease;
+}
+.navbar-tech .nav-link:hover,
+.navbar-tech .nav-link.active { color: #172033 !important; }
+.navbar-tech .nav-link.active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0.12rem;
+  left: 0;
+  height: 2px;
+  background: #2563eb;
+  border-radius: 2px;
+  content: "";
+}
+.btn-nav-cta {
+  gap: 0.55rem;
+  padding: 0.58rem 0.1rem 0.58rem 0.75rem;
+  color: #172033;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+.btn-nav-cta i { color: #2563eb; font-size: 0.72rem; }
+.btn-nav-cta:hover {
+  color: #2563eb;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+.navbar-toggler {
+  width: 40px;
+  height: 40px;
+  color: #172033 !important;
+  border-color: transparent !important;
+  border-radius: 50%;
+}
+.hero-tech { padding-top: 8.1rem; }
+.hero-tech .row { --bs-gutter-x: 3rem; }
+.hero-headline {
+  max-width: 500px;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: clamp(1.8rem, 2.6vw, 2.3rem);
+  line-height: 1.14;
+  letter-spacing: -0.042em;
+}
+.hero-name,
+.hero-role { display: block; }
+.hero-role { margin-top: 0.16em; }
+.hero-lead {
+  max-width: 100%;
+  margin-bottom: 1.1rem;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  text-align: justify;
+  text-justify: inter-word;
+}
+.impact-metrics-bar {
+  gap: 0.4rem;
+  padding: 0.78rem 0.55rem;
+  margin-bottom: 1.05rem;
+}
+.metric-value {
+  font-size: clamp(1.1rem, 1.5vw, 1.32rem);
+  line-height: 1.15;
+}
+.metric-label {
+  margin-top: 0.25rem;
+  font-size: 0.56rem;
+  line-height: 1.35;
+  letter-spacing: 0.025em;
+}
+.hero-cta-group { gap: 0.55rem; margin-bottom: 1rem; }
+.btn-tech-primary,
+.btn-tech-outline {
+  min-height: 40px;
+  padding: 0.58rem 0.88rem;
+  gap: 0.42rem;
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+.hero-cta-group .social-pill-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  margin-left: 0.05rem;
+  color: #64748b;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+.hero-cta-group .social-pill-link:hover {
+  color: #2563eb;
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+.hero-tech > .container > .row { align-items: center; }
+.hero-tech > .container > .row > [class*="col-"]:first-child { align-self: center; }
+.hero-visual-col { align-self: center; }
+.hero-work-card { padding: 0.85rem; border-radius: 16px; }
+.hero-work-card-top { padding: 0.25rem 0.2rem 0.75rem; }
+.hero-featured-work {
+  height: clamp(205px, 20vw, 250px);
+  border-radius: 11px;
+}
+.hero-featured-image { object-position: center 43%; }
+.hero-image-shade {
+  inset: 48% 0 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.02), rgba(15, 23, 42, 0.82));
+}
+.hero-featured-caption { right: 1rem; bottom: 0.9rem; left: 1rem; gap: 0.12rem; }
+.hero-featured-type { font-size: 0.68rem; letter-spacing: 0.025em; }
+.hero-featured-name { font-size: 1.08rem; }
+.hero-work-thumbnails { gap: 0.6rem; margin-top: 0.6rem; }
+.hero-work-thumb { height: 82px; border-radius: 9px; }
+.hero-work-thumb > span { right: 0.6rem; bottom: 0.5rem; left: 0.6rem; }
+.hero-work-thumb strong { font-size: 0.75rem; }
+.hero-work-thumb small { font-size: 0.62rem; }
+@media (min-width: 992px) {
+  .hero-tech > .container > .row > [class*="col-"]:first-child {
+    transform: none;
+  }
+}
+@media (max-width: 991.98px) {
+  .navbar-tech > .container { flex-wrap: wrap; }
+  .navbar-brand-tech { margin-right: 0; }
+  .hero-tech { padding-top: 7.25rem; }
+  .hero-headline { font-size: clamp(1.8rem, 4.8vw, 2.25rem); }
+  .hero-lead { max-width: 560px; }
+  .hero-lead { font-size: 0.84rem; }
+  .metric-value { font-size: 1.22rem; }
+  .metric-label { font-size: 0.58rem; }
+  .btn-tech-primary,
+  .btn-tech-outline { font-size: 0.78rem; }
+  .hero-cta-group { flex-wrap: wrap; }
+  .hero-tech > .container > .row > [class*="col-"]:first-child { transform: none; }
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 0.65rem 0 0.25rem;
+    border-top: 1px solid #eeece8;
+  }
+  .nav-pill-wrapper {
+    align-items: stretch;
+    width: 100%;
+    margin: 0 0 0.4rem !important;
+    flex-direction: column;
+  }
+  .navbar-tech .nav-link { padding: 0.65rem 0 !important; }
+  .navbar-tech .nav-link.active::after { right: auto; width: 1.3rem; }
+  .navbar-collapse > .d-flex { width: 100%; }
+  .btn-nav-cta { justify-content: flex-start; padding-left: 0; }
+}
