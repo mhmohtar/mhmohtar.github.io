@@ -25,13 +25,13 @@
   <nav class="navbar navbar-expand-lg navbar-tech fixed-top" id="mainNavbar">
     <div class="container">
       <a class="navbar-brand navbar-brand-tech" href="#home" id="brandLink" aria-label="Kembali ke home">
-        <span class="brand-name-lockup">Portfolio<span class="brand-period">.</span></span>
+        <span class="brand-name-lockup">Portfolio</span>
       </a>
 
       <button class="navbar-toggler border-0 text-cyan" type="button" data-bs-toggle="collapse"
         data-bs-target="#navbarTechMenu" aria-controls="navbarTechMenu" aria-expanded="false"
         aria-label="Toggle navigation" id="navToggleBtn">
-        <i class="fa-solid fa-bars-staggered fs-4"></i>
+        <i class="fa-solid fa-bars fs-4"></i>
       </button>
 
       <div class="collapse navbar-collapse" id="navbarTechMenu">
@@ -113,17 +113,19 @@ solutions that meet business needs
               <span>Lihat CV / Resume</span>
             </a>
             <!-- Social Media Quick Links -->
-            <a href="https://github.com/mhmohtar/" target="_blank" rel="noopener noreferrer" class="social-pill-link"
-              aria-label="GitHub Profile" id="heroLinkGithub">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/mhmohtar/" target="_blank" rel="noopener noreferrer"
-              class="social-pill-link" aria-label="LinkedIn Profile" id="heroLinkLinkedin">
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="#contact" class="social-pill-link" aria-label="Informasi Kontak" id="heroLinkMail">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
+            <div class="hero-social-list" aria-label="Profil sosial">
+              <a href="https://github.com/mhmohtar/" target="_blank" rel="noopener noreferrer" class="social-pill-link"
+                aria-label="GitHub Profile" id="heroLinkGithub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/mhmohtar/" target="_blank" rel="noopener noreferrer"
+                class="social-pill-link" aria-label="LinkedIn Profile" id="heroLinkLinkedin">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="#contact" class="social-pill-link" aria-label="Informasi Kontak" id="heroLinkMail">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -205,12 +207,6 @@ solutions that meet business needs
                 <strong>Problem & Solution:</strong> Kebutuhan booking tur dan rental armada dinamis. Dibangun dengan
                 sistem kalkulasi jadwal real-time, mitigasi overbooking, dan integrasi pesan instan.
               </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">Laravel</span>
-                <span class="tech-pill">Bootstrap 5</span>
-                <span class="tech-pill">MySQL</span>
-                <span class="tech-pill">Live Booking</span>
-              </div>
             </div>
             <div class="project-card-footer">
               <a href="https://lbtranstour.com/id" target="_blank" rel="noopener noreferrer" class="btn-card-action"
@@ -238,12 +234,6 @@ solutions that meet business needs
                 <strong>Problem & Solution:</strong> Menangani kompleksitas regulasi sertifikasi produk melalui alur
                 multi-tier approval, RBAC per departemen, dan audit tracking dokumen otomatis.
               </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">PHP</span>
-                <span class="tech-pill">CodeIgniter</span>
-                <span class="tech-pill">MySQL</span>
-                <span class="tech-pill">Multi-Tier RBAC</span>
-              </div>
             </div>
             <div class="project-card-footer">
               <a href="view/detail_bpom.html" class="btn-card-action" id="linkProjBpom">
@@ -268,12 +258,6 @@ solutions that meet business needs
               <div class="project-problem-solution">
                 <strong>Problem & Solution:</strong> Mengatasi selisih stok dan laporan terfragmentasi via sinkronisasi
                 kasir multi-cabang terpusat, kontrol bahan mentah gudang, dan rekapitulasi shift.
-              </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">PHP</span>
-                <span class="tech-pill">MySQL</span>
-                <span class="tech-pill">JavaScript</span>
-                <span class="tech-pill">Inventory Engine</span>
               </div>
             </div>
             <div class="project-card-footer">
@@ -300,12 +284,6 @@ solutions that meet business needs
                 <strong>Problem & Solution:</strong> Menghilangkan human error tagihan santri dengan arsitektur
                 transaksi atomik (ACID), auto-generate kwitansi, dan analitik rekapitulasi tunggakan akurat.
               </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">PHP</span>
-                <span class="tech-pill">MySQL</span>
-                <span class="tech-pill">Bootstrap</span>
-                <span class="tech-pill">Financial Ledger</span>
-              </div>
             </div>
             <div class="project-card-footer">
               <a href="view/detail_pembayaran.html" class="btn-card-action" id="linkProjAlhoirot">
@@ -330,12 +308,6 @@ solutions that meet business needs
               <div class="project-problem-solution">
                 <strong>Problem & Solution:</strong> Penjelajahan katalog film real-time dengan latensi minim
                 memanfaatkan REST API IMDb, query debounce, pagination dinamis, dan modal preview instan.
-              </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">React JS</span>
-                <span class="tech-pill">REST API</span>
-                <span class="tech-pill">JavaScript ES6+</span>
-                <span class="tech-pill">Async Fetch</span>
               </div>
             </div>
             <div class="project-card-footer">
@@ -362,12 +334,6 @@ solutions that meet business needs
               <div class="project-problem-solution">
                 <strong>Problem & Solution:</strong> Membangun kredibilitas digital firma hukum korporat lewat landing
                 page berperforma tinggi, optimasi SEO semantik, dan jalur konversi konsultasi cepat.
-              </div>
-              <div class="tech-pills-list">
-                <span class="tech-pill">HTML5</span>
-                <span class="tech-pill">CSS3</span>
-                <span class="tech-pill">JavaScript</span>
-                <span class="tech-pill">SEO Architecture</span>
               </div>
             </div>
             <div class="project-card-footer">
@@ -530,6 +496,36 @@ solutions that meet business needs
         navbar.classList.remove('scrolled');
       }
     });
+
+    // Keep the active navigation underline in sync with the visible section.
+    const navSectionLinks = [...document.querySelectorAll('#navbarTechMenu .nav-link')];
+    const navSections = navSectionLinks.map(link =>
+      document.querySelector(link.getAttribute('href') === '#home' ? '#hero' : link.getAttribute('href'))
+    ).filter(Boolean);
+
+    function updateActiveNav() {
+      const marker = window.scrollY + document.getElementById('mainNavbar').offsetHeight + 96;
+      let activeSection = navSections[0];
+
+      navSections.forEach(section => {
+        if (section.offsetTop <= marker) activeSection = section;
+      });
+
+      navSectionLinks.forEach(link => {
+        const target = link.getAttribute('href') === '#home' ? '#hero' : link.getAttribute('href');
+        const isActive = activeSection && activeSection.matches(target);
+        link.classList.toggle('active', isActive);
+        if (isActive) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    window.addEventListener('resize', updateActiveNav);
+    navSectionLinks.forEach(link => link.addEventListener('click', () => {
+      window.setTimeout(updateActiveNav, 0);
+    }));
+    updateActiveNav();
 
     // Filter Projects
     function filterProjects(category) {
