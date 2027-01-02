@@ -2660,3 +2660,6 @@ section { padding: 5.5rem 0; }
 @media (max-width: 359.98px) {
   .footer-meta { align-items: flex-start; flex-direction: column; gap: 0.55rem; }
 }
+
+/* Tighter spacing between content sections; keep the hero unchanged. */
+section:not(.hero-tech) { padding-top: 3.75rem; }
